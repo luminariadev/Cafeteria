@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">Cafeteria Menu</string>
+    <string name="greeting_name">Halo Rizkia</string>
+
+    <string name="list">List</string>
+    <string name="grid">Grid</string>
+
+    <!-- Data makanan -->
+    <string-array name="data_name">
+        <item>Donut</item>
+        <item>Froyo</item>
+        <item>Ice Cream</item>
+        <item>Coffe</item>
+        <item>Matcha</item>
+        <item>Mango Juice</item>
+        <item>Strawberry juice</item>
+        <item>Steak</item>
+        <item>Burger</item>
+        <item>Kebab</item>
+    </string-array>
+
+    <string-array name="data_description">
+        <item>Donut manis dengan topping cokelat dan gula halus yang lembut.</item>
+        <item>Froyo segar berbahan dasar yogurt, cocok untuk hari panas.</item>
+        <item>Ice cream lembut dengan rasa vanilla dan taburan kacang renyah.</item>
+        <item>Coffe original yang dibuat langsung dari olahan biji kopi.</item>
+        <item>Minuman matcha adalah minuman berbahan bubuk teh hijau yang digiling sangat halus. Berbeda dengan teh hijau biasa, matcha dibuat dari daun teh Camellia sinensis yang ditanam khusus di tempat teduh untuk meningkatkan kadar klorofil dan L-theanine.</item>
+        <item>Jus Mangga yang dibuat langsung dari buah mangga segar tanpa pestisida.</item>
+        <item>Jus Stoberi yang diambil dari perkebunan ternama.</item>
+        <item>Daging sapi pilihan setara wagyu A5.</item>
+        <item>Burger yang dibuat dengan sepenuh hati.</item>
+        <item>Kebab khas Turki.</item>
+    </string-array>
+
+    <string name="menu_name_label">Nama Makanan</string>
+    <string name="menu_description_label">Deskripsi</string>
+
+    <string name="app_title">Cafeteria</string>
+    <string name="app_tagline">Make your day productive ✨</string>
+    <string name="btn_start">Let\'s Start</string>
+
+    <string name="welcome_auth">Welcome! Choose your action</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="continue_label">Continue</string>
+
+    <string name="sign_up_title">Create Account</string>
+    <string name="hint_name">Full Name</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_sign_up">Sign Up</string>
+    <string name="back_to_sign_in">Already have an account? Sign In</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>
