@@ -1,6 +1,12 @@
 # ☕ Cafeteria
 ### Aplikasi Pemesanan Menu Makanan dan Minuman Sederhana
 
+[![Android CI](https://github.com/luminariadev/cafeteria/actions/workflows/ci.yml/badge.svg)](https://github.com/luminariadev/cafeteria/actions/workflows/ci.yml)
+[![Kotlin](https://img.shields.io/badge/Kotlin-2.0+-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Android](https://img.shields.io/badge/Android-SDK_35-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+
 Cafeteria adalah aplikasi Android sederhana berbasis **Kotlin** yang menampilkan daftar menu makanan dan minuman menggunakan **RecyclerView**.
 Pengguna dapat memilih beberapa menu sekaligus, melihat pesanan, dan mengisi data alamat pengiriman.
 Aplikasi ini juga memiliki tampilan **Splash Screen**, **Login**, **Register**, dan **Profile** dengan navigasi melalui **Bottom Navigation Bar**.
